@@ -64,7 +64,7 @@ case $choice in
         wget -O hy2.sh https://raw.githubusercontent.com/zrlhk/alpine-hysteria2/main/hy2.sh && sh hy2.sh
         ;;
     7)
-        wget -O hy2.sh https://raw.githubusercontent.com/ypkin/hysteria-setup/refs/heads/main/hy2.sh && chmod +x hy2.sh && ./hy2.sh
+        wget -O hy2.sh https://raw.githubusercontent.com/noctvale/hysteria-setup/refs/heads/main/hy2.sh && chmod +x hy2.sh && ./hy2.sh
         ;;
     8)
         bash <(curl -L -s media.ispvps.com)
